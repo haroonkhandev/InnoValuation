@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+coverage
+npm-debug.log*
+*.tsbuildinfo
+.env*
+Dockerfile
+.dockerignore
+# Notes for people and tools, not needed to build or run the site.
+*.md
