@@ -801,7 +801,7 @@ function IqSide({
     );
   }
   return (
-    <Card className="iv-dimension-idea-select">
+    <Card className="iv-dimension-assessment">
       <DimensionPanelHeading
         title="Idea score"
         icon={Lightbulb}
@@ -818,7 +818,7 @@ function IqSide({
                   id={selectId}
                   value={iq.idea_id}
                   onChange={(event) => onSelectIdea(event.target.value)}
-                  className="h-8 max-w-44 rounded-md border border-neutral-300 bg-white px-2 text-[13px] text-neutral-900 shadow-xs focus:outline-2 focus:-outline-offset-1 focus:outline-primary"
+                  className="iv-dimension-idea-select"
                 >
                   {detail.ideas.map((idea) => (
                     <option key={idea.idea_id} value={idea.idea_id}>
